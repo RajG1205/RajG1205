@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-labelledby="t d">
+<title id="t">Footer</title>
+<desc id="d">Closing line with name and role.</desc>
+<defs><style>text{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:3 7;animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.halo{animation:halo 3.2s ease-in-out infinite}
+@keyframes halo{0%,100%{opacity:.12}50%{opacity:.5}}
+@media (prefers-reduced-motion:reduce){.flow,.halo{animation:none}}</style></defs>
+<line x1="20" y1="22" x2="880" y2="22" stroke="#22D3EE" stroke-opacity=".35"/><circle cx="450" cy="22" r="4" fill="#0A1224" stroke="#22D3EE" stroke-width="2"/><text x="450" y="46" font-size="14" fill="#8A97B0" text-anchor="middle">Raj Rajesh Gupta, AI/ML Engineer and Software Developer</text>
+</svg>

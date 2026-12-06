@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 64" width="900" height="64" role="img" aria-labelledby="t d">
+<title id="t">Technical expertise</title>
+<desc id="d">Section heading: Technical expertise</desc>
+<defs><style>text{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:3 7;animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.halo{animation:halo 3.2s ease-in-out infinite}
+@keyframes halo{0%,100%{opacity:.12}50%{opacity:.5}}
+@media (prefers-reduced-motion:reduce){.flow,.halo{animation:none}}</style></defs>
+<rect x=".5" y=".5" width="899" height="63" rx="12" fill="#0A1224" stroke="#1B2A4A"/><polygon points="22.4,36.0 38.0,45.0 38.0,49.0 22.4,40.0" fill="#0B1226" stroke="#22D3EE" stroke-opacity=".35" stroke-linejoin="round"/><polygon points="38.0,45.0 53.6,36.0 53.6,40.0 38.0,49.0" fill="#0E1730" stroke="#22D3EE" stroke-opacity=".35" stroke-linejoin="round"/><polygon points="38.0,27.0 53.6,36.0 38.0,45.0 22.4,36.0" fill="#163066" stroke="#22D3EE" stroke-opacity="0.8" stroke-linejoin="round"/><polygon points="22.4,28.0 38.0,37.0 38.0,41.0 22.4,32.0" fill="#0B1226" stroke="#22D3EE" stroke-opacity=".35" stroke-linejoin="round"/><polygon points="38.0,37.0 53.6,28.0 53.6,32.0 38.0,41.0" fill="#0E1730" stroke="#22D3EE" stroke-opacity=".35" stroke-linejoin="round"/><polygon points="38.0,19.0 53.6,28.0 38.0,37.0 22.4,28.0" fill="#2F6BFF" stroke="#22D3EE" stroke-opacity="0.8" stroke-linejoin="round"/><text x="72" y="40" font-size="26" font-weight="700" fill="#F4F7FF">Technical expertise</text><line x1="375" y1="33" x2="866" y2="33" stroke="#22D3EE" stroke-opacity=".4"/><circle cx="870" cy="33" r="3" fill="#22D3EE"/>
+</svg>
