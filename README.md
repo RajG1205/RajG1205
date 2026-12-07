@@ -1,137 +1,101 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Raj Rajesh Gupta — AI/ML Engineer and Software Developer. Engineering intelligent systems. Building software that works.">
+  <img src="assets/hero/engineering-hero.jpg" width="100%" alt="A precision Newton's cradle and gyroscope on a dark engineering workbench">
+</p>
+
+<h1 align="center">Raj Gupta</h1>
+
+<p align="center">
+  <strong>Computer Engineering · Artificial Intelligence &amp; Machine Learning</strong><br>
+  Ramrao Adik Institute of Technology · Navi Mumbai
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/raj-gupta-ai/">LinkedIn</a>
-  &nbsp;·&nbsp;
+  I build practical software at the intersection of applied AI, computer vision, and product engineering—from evidence-grounded applications to tools that connect models with useful workflows.
+</p>
+
+<p align="center">
+  <a href="https://github.com/RajG1205">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/raj-gupta-ai/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:rajwinrg21@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/RajG1205">GitHub</a>
 </p>
 
 ---
 
-<p align="center">
-  <strong>Computer Engineering · Artificial Intelligence & Machine Learning</strong><br>
-  Ramrao Adik Institute of Technology (RAIT) · Navi Mumbai, India
-</p>
+## About
 
-<h2><img src="assets/headers/about.svg" width="100%" alt="About"></h2>
+I’m a B.Tech Computer Engineering student focused on AI &amp; ML. My projects span full-stack platforms, backend services, evidence-assisted language-model workflows, and real-time computer vision. I’m interested in the engineering around the model too: dependable data flows, clear APIs, access boundaries, and interfaces that make results useful.
 
-I'm **Raj Rajesh Gupta**, a Computer Engineering student focused on applied AI and software development. I enjoy taking ideas beyond a notebook or demo: shaping the data flow, building the API and application around a model, and making the finished system useful to someone.
-
-My work spans AI-assisted applications, computer vision, backend services and full-stack products. I value clear architecture, useful interfaces, reliable data handling and honest product behaviour over technology for its own sake.
-
-<h2><img src="assets/headers/philosophy.svg" width="100%" alt="Engineering philosophy"></h2>
-
-<p align="center">
-  <img src="assets/philosophy.svg" width="100%" alt="Three engineering principles: ship working software, make models usable through real interfaces, and measure results before simplifying.">
-</p>
-
-A model is only one part of a dependable product. I aim to make the surrounding system understandable and testable: clear API boundaries, sensible data models, access control, graceful failure paths and interfaces that help people act on the result.
-
-<h2><img src="assets/headers/projects.svg" width="100%" alt="Selected projects"></h2>
+## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/RajG1205/AI-NDT-VISION">
-        <img src="assets/projects/ai-ndt-vision.svg" width="100%" alt="AI-NDT-VISION project card">
-      </a>
-      <p>Inspection intelligence for non-destructive testing, with project workspaces, inspection workflows, reporting and a separate AI inference service.</p>
-      <p><a href="https://github.com/RajG1205/AI-NDT-VISION"><strong>View repository →</strong></a></p>
+      <a href="https://github.com/RajG1205/LabSync"><img src="assets/projects/labsync.jpg" width="100%" alt="LabSync: research instruments beside an availability calendar"></a>
+      <h3><a href="https://github.com/RajG1205/LabSync">LabSync</a></h3>
+      <p>Research equipment discovery and booking, with availability checks, validated reservations, role-aware workflows, and database-enforced booking safeguards.</p>
+      <sub>React · TypeScript · TanStack Start · Supabase · PostgreSQL</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/RajG1205/Verifyai-fact-checker">
-        <img src="assets/projects/verifyai.svg" width="100%" alt="VerifyAI project card">
-      </a>
-      <p>An evidence-assisted fact-checking application that retrieves supporting sources and returns citation-backed assessments, including an uncertain outcome when evidence is insufficient.</p>
-      <p><a href="https://github.com/RajG1205/Verifyai-fact-checker"><strong>View repository →</strong></a></p>
+      <a href="https://github.com/RajG1205/VerifyAI"><img src="assets/projects/verifyai.jpg" width="100%" alt="VerifyAI: evidence documents and a precision balance"></a>
+      <h3><a href="https://github.com/RajG1205/VerifyAI">VerifyAI</a></h3>
+      <p>An evidence-assisted fact-checking app that retrieves sources, presents cited assessments, and can return an uncertain result when evidence is insufficient.</p>
+      <sub>Python · Flask · Groq · Tavily · HTML/CSS/JavaScript</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/RajG1205/LabSync">
-        <img src="assets/projects/labsync.svg" width="100%" alt="LabSync project card">
-      </a>
-      <p>A laboratory equipment discovery and booking platform with role-aware workflows, availability checks and database-level booking safeguards.</p>
-      <p><a href="https://github.com/RajG1205/LabSync"><strong>View repository →</strong></a></p>
+      <a href="https://github.com/RajG1205/AI-NDT-VISION"><img src="assets/projects/ai-ndt-vision.jpg" width="100%" alt="AI-NDT Vision: an ultrasonic probe scanning a steel pipe"></a>
+      <h3><a href="https://github.com/RajG1205/AI-NDT-VISION">AI-NDT Vision</a></h3>
+      <p>An inspection platform with project workspaces, private file storage, inspection workflows, detection results, history, and a separate inference service.</p>
+      <sub>React · TypeScript · Supabase · FastAPI · Ultralytics</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/RajG1205/assetflow">
-        <img src="assets/projects/assetflow.svg" width="100%" alt="AssetFlow project card">
-      </a>
-      <p>An asset and resource management platform built for Odoo Hackathon 2026 with Team Zenith, covering allocation, transfers, maintenance, booking and audits.</p>
-      <p><a href="https://github.com/RajG1205/assetflow"><strong>View repository →</strong></a></p>
+      <a href="https://github.com/RajG1205/assetflow"><img src="assets/projects/assetflow.jpg" width="100%" alt="AssetFlow: organized inspection instruments and an asset ledger"></a>
+      <h3><a href="https://github.com/RajG1205/assetflow">AssetFlow</a></h3>
+      <p>A team-built asset and resource management platform covering asset records, allocation and transfer workflows, maintenance, bookings, and audits. Developed for the Odoo Hackathon 2026.</p>
+      <sub>React · TypeScript · Vite · Supabase · FastAPI</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/RajG1205/Hand-Gesture-Volume-Control">
-        <img src="assets/projects/hand-gesture-volume-control.svg" width="100%" alt="Hand Gesture Volume Control project card">
-      </a>
-      <p>A touchless Windows volume-control utility using webcam input, hand-landmark tracking and distance-based gesture mapping.</p>
-      <p><a href="https://github.com/RajG1205/Hand-Gesture-Volume-Control"><strong>View repository →</strong></a></p>
+      <a href="https://github.com/RajG1205/Hand-Gesture-Volume-Control"><img src="assets/projects/gesture-volume.jpg" width="100%" alt="Touchless hand gesture detected in front of a webcam"></a>
+      <h3><a href="https://github.com/RajG1205/Hand-Gesture-Volume-Control">Hand Gesture Volume Control</a></h3>
+      <p>A Windows utility that tracks hand landmarks from a webcam and maps finger distance to system volume.</p>
+      <sub>Python · OpenCV · MediaPipe · NumPy · Pycaw</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/RajG1205/Sustain-chain-sih-26193">
-        <img src="assets/projects/sustainchain.svg" width="100%" alt="SustainChain project card">
-      </a>
-      <p>A Smart India Hackathon prototype exploring export-readiness scoring and destination-compliance workflows for seafood exports.</p>
-      <p><a href="https://github.com/RajG1205/Sustain-chain-sih-26193"><strong>View repository →</strong></a></p>
+      <h3>Engineering approach</h3>
+      <p>I like building complete paths from input to outcome: collect or retrieve useful data, apply the right model or rule, enforce the important constraints, and make the result understandable in the product.</p>
+      <p><a href="https://github.com/RajG1205?tab=repositories">Explore all repositories →</a></p>
     </td>
   </tr>
 </table>
 
-<h2><img src="assets/headers/focus.svg" width="100%" alt="Engineering focus"></h2>
+## Technical toolkit
 
-<p align="center">
-  <img src="assets/focus.svg" width="100%" alt="Engineering workflow from vision and data, through applied AI and backend systems, to full-stack applications.">
-</p>
-
-- **Applied AI:** machine learning, deep learning, evidence-grounded LLM workflows and model integration
-- **Computer vision:** image processing, hand-landmark tracking and inference-service integration
-- **Backend engineering:** API design, authentication, relational data modelling and access-control patterns
-- **Product development:** responsive React interfaces, TypeScript applications and end-to-end feature delivery
-
-<h2><img src="assets/headers/expertise.svg" width="100%" alt="Technical expertise"></h2>
-
-<p align="center">
-  <img src="assets/expertise.svg" width="100%" alt="Technical toolkit grouped by programming, AI and machine learning, backend, frontend, databases and developer tools.">
-</p>
-
-<h2><img src="assets/headers/learning.svg" width="100%" alt="Certifications and learning"></h2>
-
-| Credential | Issuer |
+| Area | Tools and technologies |
 |:--|:--|
-| AI for Beginners | HP LIFE |
-| Data Science & Analytics | HP LIFE |
-| Engineering Essentials | RAIT ACM |
-| AI Prompt Engineering Masterclass | Reliance |
-| GenAI Powered Data Analytics Job Simulation | Forage |
+| **Languages** | Python, TypeScript, JavaScript, SQL |
+| **AI &amp; vision** | Machine learning, LLM integrations, OpenCV, MediaPipe, Ultralytics |
+| **Backend &amp; data** | Flask, FastAPI, Supabase, PostgreSQL, REST APIs |
+| **Product development** | React, TanStack Start, Vite, Tailwind CSS |
 
-**Current learning focus:** strengthening data structures and algorithms, machine learning fundamentals, computer vision, backend architecture and production-minded software practices.
+## Current interests
 
-<h2><img src="assets/headers/activity.svg" width="100%" alt="GitHub activity"></h2>
+Applied AI in real products · Computer vision and inference systems · Reliable backend architecture · Automation and human-computer interaction
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RajG1205&show_icons=true&hide_border=true&bg_color=0A1224&title_color=22D3EE&text_color=C9D4EA&icon_color=2F6BFF" width="49%" alt="GitHub statistics for RajG1205">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajG1205&layout=compact&langs_count=6&hide_border=true&bg_color=0A1224&title_color=22D3EE&text_color=C9D4EA" width="49%" alt="Most-used languages in public repositories">
+## A small mechanics study
+
+<p>
+  <img src="assets/animations/newtons-cradle.gif" width="360" alt="Looping Newton's cradle animation showing idealized momentum transfer between spheres">
 </p>
 
-<p align="center"><sub>Statistics are provided by a third-party service and may occasionally be unavailable.</sub></p>
+This compact loop uses a pendulum arc and idealized one-to-one collision transfer. It’s a visual study, not a measured simulation.
 
-<h2><img src="assets/headers/contact.svg" width="100%" alt="Contact"></h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/raj-gupta-ai/"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:rajwinrg21@gmail.com"><strong>Email</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/RajG1205"><strong>GitHub</strong></a>
-</p>
+---
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Raj Rajesh Gupta — AI/ML Engineer and Software Developer.">
+  <a href="https://www.linkedin.com/in/raj-gupta-ai/">Let’s connect on LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:rajwinrg21@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RajG1205">GitHub</a>
 </p>
