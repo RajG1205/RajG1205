@@ -1,0 +1,41 @@
+{
+  "name": "Raj Rajesh Gupta",
+  "login": "RajG1205",
+  "publicRepos": 7,
+  "followers": 8,
+  "following": 7,
+  "totalStars": 3,
+  "totalForks": 0,
+  "topLanguages": [
+    {
+      "name": "TypeScript",
+      "bytes": 1237346,
+      "pct": 55.701580636215986,
+      "color": "#38bdf8"
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 490930,
+      "pct": 22.100186190230957,
+      "color": "#facc15"
+    },
+    {
+      "name": "Python",
+      "bytes": 238675,
+      "pct": 10.744427798165468,
+      "color": "#4ade80"
+    },
+    {
+      "name": "PLpgSQL",
+      "bytes": 120455,
+      "pct": 5.422520374685331,
+      "color": "#c084fc"
+    },
+    {
+      "name": "CSS",
+      "bytes": 74726,
+      "pct": 3.3639388777446855,
+      "color": "#f472b6"
+    }
+  ]
+}
