@@ -34,17 +34,17 @@
   <line x1="294" y1="30" x2="294" y2="158" stroke="#1e293b" stroke-width="1"/>
 
   <!-- Left: Total Contributions -->
-  <text x="73" y="74" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">91</text>
+  <text x="73" y="74" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">105</text>
   <text x="73" y="102" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Total Contributions</text>
   <text x="73" y="122" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="10">Dec 7 – Present</text>
 
   <!-- Center: Current Streak -->
   <circle cx="220" cy="70" r="34" stroke="#1e293b" stroke-width="4.5" fill="#0b1120" fill-opacity="0.6"/>
-  <circle cx="220" cy="70" r="34" stroke="url(#st-ring)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="48 214" transform="rotate(-90 220 70)"/>
+  <circle cx="220" cy="70" r="34" stroke="url(#st-ring)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="61 214" transform="rotate(-90 220 70)"/>
   <path d="M220 27c1.8 3.2 4.2 5.1 4.2 8.1a4.2 4.2 0 1 1-8.4 0c0-1.9.9-3.6 2.1-5.1.3 1.3 1.1 2.1 2.1 2.4-.5-1.8-.3-3.6 0-5.4z" fill="#c084fc"/>
-  <text x="220" y="79" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800">1</text>
+  <text x="220" y="79" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800">2</text>
   <text x="220" y="126" text-anchor="middle" fill="#c084fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Current Streak</text>
-  <text x="220" y="144" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="10">Dec 10 – Dec 10</text>
+  <text x="220" y="144" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="10">Dec 10 – Dec 11</text>
 
   <!-- Right: Longest Streak -->
   <text x="367" y="74" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">3</text>
