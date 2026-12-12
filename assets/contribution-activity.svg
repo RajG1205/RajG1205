@@ -401,6 +401,7 @@
   <rect x="854.6" y="129.4" width="12.2" height="12.2" rx="2.5" fill="#131c31" stroke="#1c2742" stroke-width="0.6"/>
   <rect x="854.6" y="145.2" width="12.2" height="12.2" rx="2.5" fill="#1e3a5f"/>
   <rect x="854.6" y="161.0" width="12.2" height="12.2" rx="2.5" fill="#38bdf8"/>
+  <rect x="854.6" y="176.8" width="12.2" height="12.2" rx="2.5" fill="#131c31" stroke="#1c2742" stroke-width="0.6"/>
 
   <text x="874" y="212" text-anchor="end" fill="#475569" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">github.com/RajG1205</text>
 </svg>
