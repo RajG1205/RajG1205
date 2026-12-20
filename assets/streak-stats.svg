@@ -36,7 +36,7 @@
   <!-- Left: Total Contributions -->
   <text x="73" y="74" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">105</text>
   <text x="73" y="102" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Total Contributions</text>
-  <text x="73" y="122" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="10">Dec 14 – Present</text>
+  <text x="73" y="122" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="10">Dec 21 – Present</text>
 
   <!-- Center: Current Streak -->
   <circle cx="220" cy="70" r="34" stroke="#1e293b" stroke-width="4.5" fill="#0b1120" fill-opacity="0.6"/>
